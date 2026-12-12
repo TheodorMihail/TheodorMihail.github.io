@@ -1,0 +1,257 @@
+<linker>
+  <assembly fullname="SpaceInvaders.Core, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="SpaceInvaders.Project.BreathingUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.ControlsListUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.CurrencyUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.DriftingLayerUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.FightPreviewUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.HazardBadgeUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.InspectedItemUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.InventoryStashShelfUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.InventoryStashTabUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.InventoryStashUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.InventoryView" preserve="all" />
+    <type fullname="SpaceInvaders.Project.ItemNewBadgeUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.ItemsContainerUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.ItemSlotUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.ItemTooltipArtworkUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.ItemTooltipUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.LoopingMotionUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.PlanetRotationUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.PlayerHealthGaugeUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.PointerParallaxUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.ResponsiveGridUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.ResultLevelUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.ResultValueUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.ScreenActionUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.ScreenFocusUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.ScreenPanelUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.ScreenTabsUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.ScreenTabUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.ScrollFocusUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.SoundButtonUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.StatComparisonRowUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.VolumeSettingsUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Campaign.CampaignAtmosphereUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Campaign.CampaignBackdropHUDView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Campaign.CampaignHeadingChevronUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Campaign.CampaignJourneyUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Campaign.CampaignScreenView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Campaign.CampaignShopCountdownUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Campaign.CampaignShopScreenView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Campaign.CampaignWorldBackdropUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Campaign.LevelRouteConnectorUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Campaign.LevelRouteUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Campaign.LevelSelectionView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Campaign.LevelStarsUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Campaign.LevelStopUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Campaign.SelectedLevelUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Campaign.SelectedTalentUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Campaign.TalentCardUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Campaign.TalentRankUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Campaign.TalentRespecUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Campaign.TalentTreeView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionActionUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionBackdropHUDView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionChartScrollUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionEncounterUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionEventArtworkUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionEventChangeUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionEventContinueUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionEventInspectionUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionEventOptionUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionEventScreenView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionEventTextUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionHeldTalentDetailsUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionHeldTalentsUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionHullUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionLobbyScreenView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionLobbyStatusUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionMapScreenView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionMapUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionNodeUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionPanelUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionPathUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionRewardScreenView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionShopActionUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionShopInspectorUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionShopOfferUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionShopScreenView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionShopShelfUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionSummaryResultUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionSummaryScreenView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionTalentCardUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionTalentFooterUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionTalentOfferUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionTalentsScreenView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.AimedAttackComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.AmmoUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.BackgroundDriftersComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.BackgroundLayerComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.Boss1SpaceshipBehaviourComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.Boss2SpaceshipBehaviourComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.Boss3SpaceshipBehaviourComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.BossHealthDivisionsUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.BossHealthPlateUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.BounceShipMovementComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.CollisionDetectionComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.CommsHUDView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.CommsStripUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.CritIndicatorUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.CurrencyPickupUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.DiveWarningVisualComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.DivingEnemySpaceshipBehaviourComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.EnemyArrivalVFXComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.EnemySpaceshipBehaviourComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.FireButtonUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.GameAnnouncerBannerUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.GameAnnouncerHUDView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.GameOverScreenView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.GamePausedScreenView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.GameplayHealthUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.GameplayHUDView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.GameplayRailUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.GameplayRingUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.GameplayStageUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.GameStartPromptUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.GameStartView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.HealthBarUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.HitFlashComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.HitRecoilComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.JoystickUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.KillStreakUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.LevelUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.LootCounterUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.LowHealthVignetteUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.MegaBoss2SpaceshipBehaviourComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.MegaBossSpaceshipBehaviourComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.MineLayingEnemySpaceshipBehaviourComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.MobileControlFaceUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.MobileControlsHUDView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.PlayAreaFitterUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.PlayerPowerupAuraComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.PlayerShipMovementComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.PlayerSpaceshipBehaviourComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.PowerupIndicatorUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.PowerupLegendEntryUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.PowerupLegendUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.PowerupNotificationEntryUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.PowerupNotificationsUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.ProjectileBehaviourComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.ScrollingBackgroundComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.ShieldingEnemySpaceshipBehaviourComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.ShipFlameComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.ShipHitboxComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.ShipMuzzleVFXComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.ShipWeaponComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.ShotPassThroughComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.SplittingEnemySpaceshipBehaviourComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.SpreadAttackComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.StraightAttackComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.SweepAttackComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.VictoryLootUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.VictoryScreenView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.VictoryStarsUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.WaveUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.MainMenu.MenuBackdropHUDView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.MainMenu.MenuView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.MainMenu.SettingsCreditsUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.MainMenu.SettingsView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.MainMenu.SettingsVolumeSliderUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Preload.BootView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Preload.SplashView" preserve="all" />
+    <type fullname="SpaceInvaders.Scenes.Game.BackgroundDriftersComponent/DrifterDTO" preserve="nothing" serialized="true" />
+    <type fullname="SpaceInvaders.Scenes.Game.BossPhaseDTO" preserve="nothing" serialized="true" />
+    <type fullname="SpaceInvaders.Scenes.Game.EnemySpawnDTO" preserve="nothing" serialized="true" />
+    <type fullname="SpaceInvaders.Scenes.Game.PlayerPowerupAuraComponent/AuraEffect" preserve="nothing" serialized="true" />
+    <type fullname="SpaceInvaders.Project.ControlsListUIComponent/BindingLabel" preserve="nothing" serialized="true" />
+    <type fullname="SpaceInvaders.Project.FightPreviewUIComponent/HazardInfo" preserve="nothing" serialized="true" />
+    <type fullname="SpaceInvaders.Scenes.Campaign.LevelSelectionView/LevelTypeIconDTO" preserve="nothing" serialized="true" />
+    <type fullname="SpaceInvaders.Scenes.Expedition.ExpeditionNodeIconDTO" preserve="nothing" serialized="true" />
+    <type fullname="SpaceInvaders.Scenes.Game.GameStartPromptUIComponent/Binding" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.SceneProvider" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.TextMeshPro, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="TMPro.TextMeshProUGUI" preserve="all" />
+    <type fullname="TMPro.TMP_FontAsset" preserve="all" />
+    <type fullname="TMPro.TMP_SpriteAsset" preserve="all" />
+    <type fullname="TMPro.FaceInfo_Legacy" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.FontAssetCreationSettings" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.KerningTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_Character" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontFeatureTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontWeightPair" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.VertexGradient" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_SpriteCharacter" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_SpriteGlyph" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.AnimationClip" preserve="all" />
+    <type fullname="UnityEngine.Animator" preserve="all" />
+    <type fullname="UnityEngine.RuntimeAnimatorController" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.GameObject" preserve="all" />
+    <type fullname="UnityEngine.Material" preserve="all" />
+    <type fullname="UnityEngine.Object" preserve="all" />
+    <type fullname="UnityEngine.RectTransform" preserve="all" />
+    <type fullname="UnityEngine.Shader" preserve="all" />
+    <type fullname="UnityEngine.Sprite" preserve="all" />
+    <type fullname="UnityEngine.SpriteRenderer" preserve="all" />
+    <type fullname="UnityEngine.Texture2D" preserve="all" />
+    <type fullname="UnityEngine.Transform" preserve="all" />
+    <type fullname="UnityEngine.Events.PersistentCallGroup" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.RectOffset" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.PhysicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.BoxCollider" preserve="all" />
+    <type fullname="UnityEngine.Rigidbody" preserve="all" />
+    <type fullname="UnityEngine.SphereCollider" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.UI.AspectRatioFitter" preserve="all" />
+    <type fullname="UnityEngine.UI.Button" preserve="all" />
+    <type fullname="UnityEngine.UI.CanvasScaler" preserve="all" />
+    <type fullname="UnityEngine.UI.ContentSizeFitter" preserve="all" />
+    <type fullname="UnityEngine.UI.GraphicRaycaster" preserve="all" />
+    <type fullname="UnityEngine.UI.GridLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.HorizontalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.Image" preserve="all" />
+    <type fullname="UnityEngine.UI.LayoutElement" preserve="all" />
+    <type fullname="UnityEngine.UI.Mask" preserve="all" />
+    <type fullname="UnityEngine.UI.RawImage" preserve="all" />
+    <type fullname="UnityEngine.UI.RectMask2D" preserve="all" />
+    <type fullname="UnityEngine.UI.Scrollbar" preserve="all" />
+    <type fullname="UnityEngine.UI.ScrollRect" preserve="all" />
+    <type fullname="UnityEngine.UI.Shadow" preserve="all" />
+    <type fullname="UnityEngine.UI.VerticalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.AnimationTriggers" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Button/ButtonClickedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ColorBlock" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.MaskableGraphic/CullStateChangedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Navigation" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.SpriteState" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ScrollRect/ScrollRectEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Scrollbar/ScrollEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Slider/SliderEvent" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.UIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Canvas" preserve="all" />
+    <type fullname="UnityEngine.CanvasGroup" preserve="all" />
+    <type fullname="UnityEngine.CanvasRenderer" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextCoreFontEngineModule">
+    <type fullname="UnityEngine.TextCore.FaceInfo" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.Glyph" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.GlyphMetrics" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.GlyphRect" preserve="nothing" serialized="true" />
+  </assembly>
+</linker>
