@@ -11,6 +11,16 @@ export const PLAY_BUILD = {
   updated: '2026-08-27',
 } as const;
 
+/**
+ * Stamp for the newer build of the same game, under public/play/orbit-flint.
+ * Shown below the original on the play page so the two can be compared.
+ */
+export const ORBIT_FLINT_BUILD = {
+  version: '0.1.0',
+  updated: '2026-12-12',
+  sizeMb: 78,
+} as const;
+
 /** Fixed locale, so the output does not vary with the build machine. */
 export function formatBuildDate(iso: string): string {
   return new Intl.DateTimeFormat('en-GB', {
