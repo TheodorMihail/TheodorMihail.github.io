@@ -158,8 +158,6 @@
     <type fullname="SpaceInvaders.Scenes.MainMenu.SettingsCreditsUIComponent" preserve="all" />
     <type fullname="SpaceInvaders.Scenes.MainMenu.SettingsView" preserve="all" />
     <type fullname="SpaceInvaders.Scenes.MainMenu.SettingsVolumeSliderUIComponent" preserve="all" />
-    <type fullname="SpaceInvaders.Scenes.Preload.BootView" preserve="all" />
-    <type fullname="SpaceInvaders.Scenes.Preload.SplashView" preserve="all" />
     <type fullname="SpaceInvaders.Scenes.Game.BackgroundDriftersComponent/DrifterDTO" preserve="nothing" serialized="true" />
     <type fullname="SpaceInvaders.Scenes.Game.BossPhaseDTO" preserve="nothing" serialized="true" />
     <type fullname="SpaceInvaders.Scenes.Game.EnemySpawnDTO" preserve="nothing" serialized="true" />

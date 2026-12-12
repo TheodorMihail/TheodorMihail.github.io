@@ -20,7 +20,7 @@ tech:
   - Object Pooling
   - SOLID
   - MVC
-repoUrl: https://github.com/TheodorMihail/SpaceInvaders
+repoUrl: https://github.com/TheodorMihail/OrbitFlint
 playUrl: /play/space-invaders/
 cover: ../../assets/projects/space-invaders/gameplay.png
 gallery:
