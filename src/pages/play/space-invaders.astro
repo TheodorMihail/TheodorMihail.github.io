@@ -2,11 +2,12 @@
 import { Image } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import cover from '../../assets/projects/space-invaders/gameplay.png';
-import { PLAY_BUILD, formatBuildDate } from '../../data/playBuild';
+import { PLAY_BUILD, ORBIT_FLINT_BUILD, formatBuildDate } from '../../data/playBuild';
 
 /** Everything under public/, so paths are absolute from the site root. */
 const BUILD = '/play/space-invaders';
 const buildDate = formatBuildDate(PLAY_BUILD.updated);
+const newBuildDate = formatBuildDate(ORBIT_FLINT_BUILD.updated);
 const title = 'Play Space Invaders';
 const description =
   'Play Space Invaders in the browser. A Unity arcade shooter with rogue-like progression and RPG systems.';
@@ -52,15 +53,38 @@ const description =
         </div>
       </div>
 
+      <p class="play__stamp">
+        Build v{PLAY_BUILD.version} · Updated <time datetime={PLAY_BUILD.updated}>{buildDate}</time>
+      </p>
+
       {/* Only rendered into on ?debug=1, for diagnosing devices with no attachable console. */}
       <pre class="debug" id="debug" hidden></pre>
 
       <div class="play__bar">
         <button class="button" id="fullscreen-button" type="button" hidden>Fullscreen</button>
-        <p class="play__stamp">
-          Build v{PLAY_BUILD.version} · Updated <time datetime={PLAY_BUILD.updated}>{buildDate}</time>
-        </p>
       </div>
+
+      <h2 class="play__h2 play__next">New build: Orbit Flint</h2>
+      <p class="play__lead">
+        The same game after its rework, here to compare with the original above. It keeps its own
+        progress, so playing one never touches the other.
+      </p>
+
+      {/* Framed from its own path, which is what keeps the two builds' saves apart. */}
+      <div class="play__stage play__stage--wide">
+        <iframe
+          class="play__frame"
+          src="/play/orbit-flint-embed/"
+          title="Orbit Flint, new build"
+          loading="lazy"
+          allow="fullscreen; autoplay; gamepad"
+          allowfullscreen></iframe>
+      </div>
+
+      <p class="play__stamp">
+        Build v{ORBIT_FLINT_BUILD.version} · Updated
+        <time datetime={ORBIT_FLINT_BUILD.updated}>{newBuildDate}</time>
+      </p>
 
       <div class="play__cols">
         <div>
@@ -268,6 +292,31 @@ const description =
     overflow: hidden;
   }
 
+  /* The new build is authored for 16:9. */
+  .play__stage--wide {
+    margin-top: var(--space-md);
+    aspect-ratio: 16 / 9;
+  }
+
+  .play__frame {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  .play__next {
+    max-width: 960px;
+    margin: var(--space-xl) auto 0;
+  }
+
+  .play__lead {
+    max-width: 960px;
+    margin: var(--space-xs) auto 0;
+    font-size: var(--step--1);
+    color: var(--text-muted);
+  }
+
   #unity-canvas {
     display: block;
     width: 100%;
@@ -393,20 +442,26 @@ const description =
     display: none;
   }
 
+  /* Sits directly under the stage, so it reads as metadata for the build above it. */
+  .play__stamp {
+    max-width: 960px;
+    margin: var(--space-xs) auto 0;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--text-faint);
+    text-align: right;
+  }
+
   .play__bar {
     display: flex;
-    flex-wrap: wrap;
-    align-items: center;
     justify-content: center;
-    gap: var(--space-md);
     margin-top: var(--space-md);
     min-height: 1px;
   }
 
-  .play__stamp {
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    color: var(--text-faint);
+  /* The shared button style sets display, which would otherwise override the attribute. */
+  #fullscreen-button[hidden] {
+    display: none;
   }
 
   .play__cols {
