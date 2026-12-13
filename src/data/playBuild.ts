@@ -8,7 +8,7 @@
  */
 export const PLAY_BUILD = {
   version: '0.1.0',
-  updated: '2026-12-13',
+  updated: '2026-12-14',
   sizeMb: 78,
 } as const;
 
