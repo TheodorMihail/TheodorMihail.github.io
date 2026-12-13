@@ -1,5 +1,6 @@
 <linker>
   <assembly fullname="SpaceInvaders.Core, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="SpaceInvaders.Project.BoulderDriftUIComponent" preserve="all" />
     <type fullname="SpaceInvaders.Project.BreathingUIComponent" preserve="all" />
     <type fullname="SpaceInvaders.Project.ControlsListUIComponent" preserve="all" />
     <type fullname="SpaceInvaders.Project.CurrencyUIComponent" preserve="all" />
@@ -17,6 +18,7 @@
     <type fullname="SpaceInvaders.Project.ItemTooltipArtworkUIComponent" preserve="all" />
     <type fullname="SpaceInvaders.Project.ItemTooltipUIComponent" preserve="all" />
     <type fullname="SpaceInvaders.Project.LoopingMotionUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.OrbitalBeltUIComponent" preserve="all" />
     <type fullname="SpaceInvaders.Project.PlanetRotationUIComponent" preserve="all" />
     <type fullname="SpaceInvaders.Project.PlayerHealthGaugeUIComponent" preserve="all" />
     <type fullname="SpaceInvaders.Project.PointerParallaxUIComponent" preserve="all" />
@@ -29,7 +31,9 @@
     <type fullname="SpaceInvaders.Project.ScreenTabsUIComponent" preserve="all" />
     <type fullname="SpaceInvaders.Project.ScreenTabUIComponent" preserve="all" />
     <type fullname="SpaceInvaders.Project.ScrollFocusUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.SkyMotionUIComponent" preserve="all" />
     <type fullname="SpaceInvaders.Project.SoundButtonUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.StarlightUIComponent" preserve="all" />
     <type fullname="SpaceInvaders.Project.StatComparisonRowUIComponent" preserve="all" />
     <type fullname="SpaceInvaders.Project.VolumeSettingsUIComponent" preserve="all" />
     <type fullname="SpaceInvaders.Scenes.Campaign.CampaignAtmosphereUIComponent" preserve="all" />
@@ -158,6 +162,7 @@
     <type fullname="SpaceInvaders.Scenes.MainMenu.SettingsCreditsUIComponent" preserve="all" />
     <type fullname="SpaceInvaders.Scenes.MainMenu.SettingsView" preserve="all" />
     <type fullname="SpaceInvaders.Scenes.MainMenu.SettingsVolumeSliderUIComponent" preserve="all" />
+    <type fullname="SpaceInvaders.Project.BoulderDriftUIComponent/Boulder" preserve="nothing" serialized="true" />
     <type fullname="SpaceInvaders.Scenes.Game.BackgroundDriftersComponent/DrifterDTO" preserve="nothing" serialized="true" />
     <type fullname="SpaceInvaders.Scenes.Game.BossPhaseDTO" preserve="nothing" serialized="true" />
     <type fullname="SpaceInvaders.Scenes.Game.EnemySpawnDTO" preserve="nothing" serialized="true" />
