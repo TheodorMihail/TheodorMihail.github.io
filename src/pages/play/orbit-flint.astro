@@ -1,32 +1,31 @@
 ---
 import { Image } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import cover from '../../assets/projects/space-invaders/gameplay.png';
-import { PLAY_BUILD, ORBIT_FLINT_BUILD, formatBuildDate } from '../../data/playBuild';
+import cover from '../../assets/projects/orbit-flint/gameplay.png';
+import { PLAY_BUILD, formatBuildDate } from '../../data/playBuild';
 
 /** Everything under public/, so paths are absolute from the site root. */
-const BUILD = '/play/space-invaders';
+const BUILD = '/play/orbit-flint';
 const buildDate = formatBuildDate(PLAY_BUILD.updated);
-const newBuildDate = formatBuildDate(ORBIT_FLINT_BUILD.updated);
-const title = 'Play Space Invaders';
+const title = 'Play Orbit Flint';
 const description =
-  'Play Space Invaders in the browser. A Unity arcade shooter with rogue-like progression and RPG systems.';
+  'Play Orbit Flint in the browser. A Unity arcade shooter with a world-based Campaign and a rogue-like Expedition.';
 ---
 
 <BaseLayout title={title} description={description}>
   <section class="section">
     <div class="container">
-      <a class="play__back" href="/projects/space-invaders/">Back to the project</a>
-      <h1 class="play__title">Space Invaders</h1>
+      <a class="play__back" href="/projects/orbit-flint/">Back to the project</a>
+      <h1 class="play__title">Orbit Flint</h1>
 
       <div class="play__stage" id="stage">
-        <canvas id="unity-canvas" width="960" height="600" tabindex="-1"></canvas>
+        <canvas id="unity-canvas" width="1280" height="720" tabindex="-1"></canvas>
 
         <div class="poster" id="poster">
           <Image
             class="poster__shot"
             src={cover}
-            alt="Space Invaders gameplay"
+            alt="Orbit Flint gameplay"
             widths={[640, 960, 1280]}
             sizes="(min-width: 70rem) 960px, 95vw"
             loading="eager"
@@ -36,7 +35,9 @@ const description =
               Play now
             </button>
             {/* Note text is swapped by script on touch devices. */}
-            <p class="poster__note" id="poster-note">Around 37 MB. Keyboard recommended.</p>
+            <p class="poster__note" id="poster-note">
+              Around {PLAY_BUILD.sizeMb} MB. Keyboard recommended.
+            </p>
           </div>
         </div>
 
@@ -63,28 +64,6 @@ const description =
       <div class="play__bar">
         <button class="button" id="fullscreen-button" type="button" hidden>Fullscreen</button>
       </div>
-
-      <h2 class="play__h2 play__next">New build: Orbit Flint</h2>
-      <p class="play__lead">
-        The same game after its rework, here to compare with the original above. It keeps its own
-        progress, so playing one never touches the other.
-      </p>
-
-      {/* Framed from its own path, which is what keeps the two builds' saves apart. */}
-      <div class="play__stage play__stage--wide">
-        <iframe
-          class="play__frame"
-          src="/play/orbit-flint-embed/"
-          title="Orbit Flint, new build"
-          loading="lazy"
-          allow="fullscreen; autoplay; gamepad"
-          allowfullscreen></iframe>
-      </div>
-
-      <p class="play__stamp">
-        Build v{ORBIT_FLINT_BUILD.version} · Updated
-        <time datetime={ORBIT_FLINT_BUILD.updated}>{newBuildDate}</time>
-      </p>
 
       <div class="play__cols">
         <div>
@@ -127,7 +106,7 @@ const description =
           <h2 class="play__h2">Notes</h2>
           <ul class="notes">
             <li>Desktop browser recommended. Touch controls exist but the game is tuned for keyboard</li>
-            <li>Progress is saved in the browser, so talents, loot and level stars persist between visits</li>
+            <li>Progress is saved in the browser, so talents, gear, level stars and an Expedition run in progress persist between visits</li>
             <li>Clearing site data resets progression</li>
           </ul>
         </div>
@@ -200,7 +179,7 @@ const description =
     /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
 
   if (isTouch) {
-    posterNote.textContent = 'Around 37 MB. Playable on touch, best on desktop.';
+    posterNote.textContent = `Around ${PLAY_BUILD.sizeMb} MB. Playable on touch, best on desktop.`;
   }
 
   playButton.addEventListener('click', () => {
@@ -224,8 +203,8 @@ const description =
           frameworkUrl: `${BUILD}/Build/WebGL.framework.js.unityweb`,
           codeUrl: `${BUILD}/Build/WebGL.wasm.unityweb`,
           streamingAssetsUrl: `${BUILD}/StreamingAssets`,
-          companyName: 'Theodor Mihail Holban',
-          productName: 'Space Invaders',
+          companyName: 'mkthstudio',
+          productName: 'Orbit Flint',
           productVersion: PLAY_BUILD.version,
           /* Unity routes engine-level warnings and errors here rather than to console. */
           showBanner: (message, type) => {
@@ -252,6 +231,7 @@ const description =
           fullscreenButton.addEventListener('click', () => {
             unityInstance.SetFullscreen(1);
           });
+          canvas.focus();
         })
         .catch((message) => {
           showFailure(String(message));
@@ -279,42 +259,17 @@ const description =
     font-size: var(--step-3);
   }
 
-  /* Fixed 16:10 box, matching the build's 960x600, so nothing reflows on load. */
+  /* Fixed 16:9 box, the shape the game is authored for, so nothing reflows on load. */
   .play__stage {
     margin-top: var(--space-lg);
     position: relative;
-    aspect-ratio: 960 / 600;
+    aspect-ratio: 16 / 9;
     max-width: 960px;
     margin-inline: auto;
     border: 1px solid var(--hairline);
     border-radius: var(--radius-lg);
     background: var(--canvas-deep);
     overflow: hidden;
-  }
-
-  /* The new build is authored for 16:9. */
-  .play__stage--wide {
-    margin-top: var(--space-md);
-    aspect-ratio: 16 / 9;
-  }
-
-  .play__frame {
-    display: block;
-    width: 100%;
-    height: 100%;
-    border: 0;
-  }
-
-  .play__next {
-    max-width: 960px;
-    margin: var(--space-xl) auto 0;
-  }
-
-  .play__lead {
-    max-width: 960px;
-    margin: var(--space-xs) auto 0;
-    font-size: var(--step--1);
-    color: var(--text-muted);
   }
 
   #unity-canvas {

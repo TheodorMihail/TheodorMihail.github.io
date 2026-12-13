@@ -16,6 +16,11 @@ export default defineConfig({
       filter: (page) => !UNLISTED.some((path) => page.endsWith(path)),
     }),
   ],
+  // Old addresses of the renamed project, kept working for links already shared.
+  redirects: {
+    '/projects/space-invaders': '/projects/orbit-flint/',
+    '/play/space-invaders': '/play/orbit-flint/',
+  },
   build: {
     format: 'directory',
   },
