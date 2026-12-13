@@ -158,6 +158,7 @@
     <type fullname="OrbitFlint.Scenes.Game.VictoryStarsUIComponent" preserve="all" />
     <type fullname="OrbitFlint.Scenes.Game.WaveUIComponent" preserve="all" />
     <type fullname="OrbitFlint.Scenes.MainMenu.MenuBackdropHUDView" preserve="all" />
+    <type fullname="OrbitFlint.Scenes.MainMenu.MenuEditionUIComponent" preserve="all" />
     <type fullname="OrbitFlint.Scenes.MainMenu.MenuView" preserve="all" />
     <type fullname="OrbitFlint.Scenes.MainMenu.SettingsCreditsUIComponent" preserve="all" />
     <type fullname="OrbitFlint.Scenes.MainMenu.SettingsView" preserve="all" />
