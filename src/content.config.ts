@@ -42,7 +42,8 @@ const projects = defineCollection({
       tech: z.array(z.string()).default([]),
       /** Card chips. What the project is, not how it is built. Falls back to `tech`. */
       tags: z.array(z.string()).default([]),
-      repoUrl: z.url(),
+      /** Omit for a private repository, which drops the source button. */
+      repoUrl: z.url().optional(),
       /** Set once a playable build exists, which turns on the play button. */
       playUrl: z.string().optional(),
       /** With no cover, the card falls back to the generated module diagram. */

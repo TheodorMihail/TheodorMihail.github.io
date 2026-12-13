@@ -13,8 +13,8 @@ const { project } = Astro.props;
 const { title, tagline, status, blurb, tech, tags, repoUrl, cover, hasPage } = project.data;
 
 /** Projects without a page link straight out to the repo. */
-const href = hasPage ? `/projects/${project.id}/` : repoUrl;
-const external = !hasPage;
+const external = !hasPage && repoUrl !== undefined;
+const href = external ? repoUrl : `/projects/${project.id}/`;
 
 /** Chips describe what the project is. The stack stays on the detail page. */
 const chips = tags.length > 0 ? tags : tech;

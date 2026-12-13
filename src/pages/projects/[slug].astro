@@ -54,19 +54,29 @@ const { Content } = await render(project);
           {tech.map((item) => <li>{item}</li>)}
         </ul>
 
-        <div class="project__actions">
-          <a
-            class="button button--primary"
-            href={repoUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            View source
-            <ExternalIcon class="project__external" />
-            <span class="visually-hidden">(opens in a new tab)</span>
-          </a>
-          {playUrl && <a class="button" href={playUrl}>Play in browser</a>}
-        </div>
+        {
+          (repoUrl || playUrl) && (
+            <div class="project__actions">
+              {playUrl && (
+                <a class="button button--primary" href={playUrl}>
+                  Play in browser
+                </a>
+              )}
+              {repoUrl && (
+                <a
+                  class={playUrl ? 'button' : 'button button--primary'}
+                  href={repoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View source
+                  <ExternalIcon class="project__external" />
+                  <span class="visually-hidden">(opens in a new tab)</span>
+                </a>
+              )}
+            </div>
+          )
+        }
       </div>
     </header>
 

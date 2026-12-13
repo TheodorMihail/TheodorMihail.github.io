@@ -79,11 +79,11 @@ Prose lives in `src/components/About.astro` and `src/components/Contact.astro`.
 ## Personal projects
 
 One Markdown file per project in `src/content/projects/`. The filename is the URL slug, so
-`space-invaders.md` serves at `/projects/space-invaders/`. Sort order comes from `order` (1 first).
+`orbit-flint.md` serves at `/projects/orbit-flint/`. Sort order comes from `order` (1 first).
 
 ```markdown
 ---
-title: Space Invaders
+title: Orbit Flint
 tagline: One line, shown in green under the title
 role: Solo developer
 year: '2025'                    # quote it, or YAML reads it as a number
@@ -91,11 +91,11 @@ status: In development          # optional
 blurb: Card copy. Kept short, since the grid has to stay scannable.
 tags: [Progression, Boss Fights] # card chips: what it is
 tech: [Unity 6, 'C#', Zenject]  # detail page header: how it is built
-repoUrl: https://github.com/TheodorMihail/SpaceInvaders
-playUrl: /play/space-invaders/  # optional, see below
-cover: ../../assets/projects/space-invaders/gameplay.png
+repoUrl: https://github.com/TheodorMihail/BaseArchitecture  # optional, omit for a private repo
+playUrl: /play/orbit-flint/     # optional, see below
+cover: ../../assets/projects/orbit-flint/gameplay.png
 gallery:
-  - ../../assets/projects/space-invaders/talents.png
+  - ../../assets/projects/orbit-flint/talents.png
 highlights:
   - Bullet shown in the sidebar on the detail page
 hasPage: true
@@ -115,7 +115,7 @@ file. Astro converts them to WebP and generates a `srcset`, so commit the full-r
 
 `cover` is used **only by the card**, where it crops to 16:9, so use landscape. The detail page
 shows `gallery` instead, uncropped in a grid below the write-up. To show the cover shot there too,
-list it in `gallery` as well, which is what `space-invaders.md` does.
+list it in `gallery` as well, which is what `orbit-flint.md` does.
 
 That split is deliberate: a full-width hero image pushes the technical content below the fold, and
 on a project page the writing is the thing worth reading first.
@@ -138,12 +138,11 @@ page header and says **how it is built**. With no `tags`, the card falls back to
 
 ### Refreshing the playable build
 
-1. Replace `public/play/space-invaders/` wholesale (delete `Build/` and `StreamingAssets/` first,
+1. Replace `public/play/orbit-flint/` wholesale (delete `Build/` and `StreamingAssets/` first,
    rather than copying over them, so renamed Addressables bundles do not accumulate).
-2. Update **both** fields in `src/data/playBuild.ts`: `version` to match `bundleVersion` in the
-   game's ProjectSettings, and `updated` to today in `YYYY-MM-DD`.
-3. Check the download size quoted on the poster in `src/pages/play/space-invaders.astro` still
-   matches.
+2. Update the fields in `src/data/playBuild.ts`: `version` to match `bundleVersion` in the game's
+   ProjectSettings, `updated` to today in `YYYY-MM-DD`, and `sizeMb` to the new download size,
+   which the poster quotes.
 
 The version and date render under the game as "Build v0.1.0 · Updated 27 August 2026", and the
 version is also passed to the Unity loader, so it is defined in one place only.
@@ -151,7 +150,11 @@ version is also passed to the Unity loader, so it is defined in one place only.
 ### The playable build slot
 
 Until `playUrl` is set, the detail page shows a dashed "Playable build" placeholder where the game
-will go. Setting `playUrl` replaces it and adds a "Play in browser" button next to "View source".
+will go. Setting `playUrl` replaces it and adds a "Play in browser" button.
+
+### The source button
+
+"View source" renders only when `repoUrl` is set. Omit the field for a private repository.
 
 ### Adding a project
 
