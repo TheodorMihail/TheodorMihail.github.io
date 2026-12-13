@@ -1,7 +1,7 @@
 # theodormihail.github.io
 
-Personal portfolio site covering experience, personal projects, and (soon) a playable browser build of
-[Space Invaders](https://github.com/TheodorMihail/SpaceInvaders).
+Personal portfolio site covering experience, personal projects, and a playable browser build of
+[Orbit Flint](https://theodormihail.github.io/play/orbit-flint/).
 
 Live at **https://theodormihail.github.io**
 
