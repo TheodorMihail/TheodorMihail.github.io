@@ -17,7 +17,7 @@ export const PLAY_BUILD = {
  */
 export const ORBIT_FLINT_BUILD = {
   version: '0.1.0',
-  updated: '2026-12-12',
+  updated: '2026-12-13',
   sizeMb: 78,
 } as const;
 
