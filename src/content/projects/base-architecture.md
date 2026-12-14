@@ -3,7 +3,7 @@ title: BaseArchitecture
 tagline: Foundation package for new Unity projects
 role: Author
 year: '2025'
-status: v1.8.0
+status: v1.9.0
 blurb: A Unity package that establishes the foundation layer for new projects, providing tested implementations of the design patterns, tools and systems most titles require, so development begins from an established base rather than from scratch.
 tags:
   - Factory
