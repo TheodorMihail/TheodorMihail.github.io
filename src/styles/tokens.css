@@ -1,16 +1,16 @@
 /* Design tokens.
-   Readability first: a neutral grey-dark canvas (not near-black) so text
-   contrast stays high, with green reserved for interaction and emphasis. */
+   A deep space canvas with high-contrast text, and green reserved for
+   interaction and emphasis. */
 
 
 :root {
-  /* Surfaces: neutral cool greys, deliberately lighter than a black canvas */
-  --canvas: #16191f;
-  --canvas-deep: #101318;
-  --surface: #1c2029;
-  --surface-raised: #232833;
-  --hairline: #2c323d;
-  --hairline-strong: #3b4351;
+  /* Surfaces: deep cool greys, cards a step lighter than the canvas */
+  --canvas: #0e1014;
+  --canvas-deep: #0a0c0f;
+  --surface: #13171c;
+  --surface-raised: #1a1f26;
+  --hairline: #242b33;
+  --hairline-strong: #343c47;
 
   /* Text: near-white body, muted greys still above 7:1 on the canvas */
   --text: #f2f4f8;
@@ -27,7 +27,8 @@
   --on-accent: #10160f;
 
   /* Type */
-  --font-display: 'Space Grotesk Variable', system-ui, sans-serif;
+  --font-display: 'Archivo', system-ui, sans-serif;
+  --display-stretch: 112%;
   --font-body: 'Inter Variable', system-ui, sans-serif;
   --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', monospace;
 
