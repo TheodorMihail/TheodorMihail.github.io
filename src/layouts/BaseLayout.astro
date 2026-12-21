@@ -1,6 +1,5 @@
 ---
-// Latin subsets only, since the site has no non-latin copy.
-import '@fontsource-variable/space-grotesk';
+// Latin subsets only, since the site has no non-latin copy. Archivo is self-hosted from /fonts.
 import '@fontsource-variable/inter';
 import '@fontsource/ibm-plex-mono/latin-400.css';
 import '../styles/global.css';
@@ -32,7 +31,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
     <link rel="canonical" href={canonical} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
-    <meta name="theme-color" content="#16191f" />
+    <meta name="theme-color" content="#0e1014" />
+    <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
     {noindex && <meta name="robots" content="noindex" />}
 
     <meta property="og:type" content="website" />

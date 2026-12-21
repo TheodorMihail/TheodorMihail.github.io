@@ -1,5 +1,16 @@
 @import './tokens.css';
 
+/* Archivo. Copyright 2017 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo).
+   Licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org). */
+@font-face {
+  font-family: 'Archivo';
+  src: url('/fonts/archivo-latin.woff2') format('woff2');
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-style: normal;
+  font-display: swap;
+}
+
 *,
 *::before,
 *::after {
@@ -54,6 +65,7 @@ h2,
 h3,
 h4 {
   font-family: var(--font-display);
+  font-stretch: var(--display-stretch);
   font-weight: 600;
   line-height: 1.15;
   letter-spacing: -0.018em;
