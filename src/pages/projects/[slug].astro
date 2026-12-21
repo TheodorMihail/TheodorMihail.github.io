@@ -16,7 +16,7 @@ export async function getStaticPaths() {
 const { project } = Astro.props;
 /* `cover` is deliberately unused here: it belongs to the card. Screenshots for
    this page live in `gallery`, below the write-up. */
-const { title, tagline, role, year, status, blurb, tech, repoUrl, playUrl, gallery, highlights } =
+const { title, tagline, role, year, status, blurb, tech, repoUrl, playUrl, storeUrl, gallery, highlights } =
   project.data;
 
 const { Content } = await render(project);
@@ -55,16 +55,23 @@ const { Content } = await render(project);
         </ul>
 
         {
-          (repoUrl || playUrl) && (
+          (repoUrl || playUrl || storeUrl) && (
             <div class="project__actions">
+              {storeUrl && (
+                <a class="button button--primary" href={storeUrl} target="_blank" rel="noopener noreferrer">
+                  Get it on Google Play
+                  <ExternalIcon class="project__external" />
+                  <span class="visually-hidden">(opens in a new tab)</span>
+                </a>
+              )}
               {playUrl && (
-                <a class="button button--primary" href={playUrl}>
+                <a class={storeUrl ? 'button' : 'button button--primary'} href={playUrl}>
                   Play in browser
                 </a>
               )}
               {repoUrl && (
                 <a
-                  class={playUrl ? 'button' : 'button button--primary'}
+                  class={playUrl || storeUrl ? 'button' : 'button button--primary'}
                   href={repoUrl}
                   target="_blank"
                   rel="noopener noreferrer"
