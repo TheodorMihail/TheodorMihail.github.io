@@ -46,6 +46,8 @@ const projects = defineCollection({
       repoUrl: z.url().optional(),
       /** Set once a playable build exists, which turns on the play button. */
       playUrl: z.string().optional(),
+      /** Set once the game is on a store, which adds a store button. */
+      storeUrl: z.url().optional(),
       /** With no cover, the card falls back to the generated module diagram. */
       cover: image().optional(),
       gallery: z.array(image()).default([]),

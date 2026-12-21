@@ -3,7 +3,7 @@ title: Orbit Flint
 tagline: An arcade shooter with a world-based Campaign and a rogue-like Expedition
 role: Solo developer
 year: '2025'
-status: In development
+status: Released on Google Play
 blurb: 'A Unity arcade shooter with two ways to play: a Campaign of worlds with their own enemies, hazards and bosses, and a rogue-like Expedition across a branching map. Talents, rolled gear and a rotating shop carry progress between fights.'
 tags:
   - Campaign Worlds
@@ -22,6 +22,7 @@ tech:
   - SOLID
   - MVC
 playUrl: /play/orbit-flint/
+storeUrl: https://play.google.com/store/apps/details?id=com.mkthstudio.orbitflint
 cover: ../../assets/projects/orbit-flint/gameplay.png
 gallery:
   - ../../assets/projects/orbit-flint/gameplay.png
