@@ -28,14 +28,14 @@ gallery:
   - ../../assets/projects/orbit-flint/gameplay.png
   - ../../assets/projects/orbit-flint/boss.png
   - ../../assets/projects/orbit-flint/ember.png
+  - ../../assets/projects/orbit-flint/colony.png
   - ../../assets/projects/orbit-flint/campaign.png
-  - ../../assets/projects/orbit-flint/levels.png
+  - ../../assets/projects/orbit-flint/campaign-ember.png
   - ../../assets/projects/orbit-flint/talents.png
-  - ../../assets/projects/orbit-flint/inventory.png
-  - ../../assets/projects/orbit-flint/shop.png
+  - ../../assets/projects/orbit-flint/market.png
+  - ../../assets/projects/orbit-flint/expedition-outpost.png
   - ../../assets/projects/orbit-flint/expedition-map.png
   - ../../assets/projects/orbit-flint/expedition-event.png
-  - ../../assets/projects/orbit-flint/menu.png
 highlights:
   - Interface-driven throughout, so every system is substitutable, including under test
   - Game modes are rule sets behind one interface, so gameplay code never branches on the mode
@@ -47,14 +47,16 @@ order: 1
 
 ## The game
 
+- **Colony**
+  - Is the home screen, an animated base where each building opens a part of the game
 - **Campaign**
   - Is divided into worlds, each with its own scenery, music, enemies, hazards and bosses
-  - A hub between levels holds the talent tree, the inventory and the shop
-  - A fight preview shows what a level holds before it is launched
+  - A level panel shows what a level holds before it is launched
 - **Expedition**
   - Is a rogue-like run across a branching map of fights, shops and events, ending in a boss
-  - Perks are drafted along the way and last for the run
+  - Starts from an outpost of its own, with gear and perks that last only for the run
   - A run resumes where it was left, including in the middle of a fight
+  - Finished runs score on a weekly leaderboard, with rewards when the week ends
 - **Presentation**
   - Mission-control radio chatter reacts to what happens in a fight
   - Every scenery is built from layers that drift, turn and shift with the pointer
@@ -88,7 +90,7 @@ versioned UPM package, so framework code stays separate from game code.
     screens are shared between modes where the design is the same
 - **Data**
   - ScriptableObjects configure almost every in-game entity, read through repositories
-  - A world is one definition that drives its hub, its level route and its arena
+  - A world is one definition that drives its scenery, its music and its difficulty
   - Each save blob is versioned on its own and kept per mode, so a content change discards only
     the data it invalidates
 - **Performance**
@@ -115,6 +117,7 @@ versioned UPM package, so framework code stays separate from game code.
   - One shop screen serves both the Campaign and the Expedition, each with its own stock rules
 - **Loot**
   - Resolves as a single weighted roll per kill, so a kill can never grant more than one reward
+  - A long run of drops without a Legendary ends in a guaranteed one
   - Unwanted items sell back for currency at a per-rarity rate
 
 Talents, equipment and powerups all combine flat and percentage bonuses, with a guaranteed floor so
